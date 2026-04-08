@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing Website Detector</title>
+  
+  <meta name="description" content="Stay Safe Online - Detect Fake Websites Instantly with our Phishing Website Detector.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <i class="fa-solid fa-shield-halved"></i> PhishingDetector
+    </div>
+    <div class="nav-links">
+      <a href="#problem">The Problem</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#features">Features</a>
+      <a href="#detector" class="btn-outline">Try Now</a>
+    </div>
+  </nav>
+
+  <!-- 1. Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1 class="glitch-text" data-text="Phishing Website Detector">Phishing Website Detector</h1>
+      <p class="subtitle">Stay Safe Online – Detect Fake Websites Instantly</p>
+      <a href="#detector" class="btn-primary">Check URL Now <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- 2. Problem Section -->
+  <section class="problem section-container" id="problem">
+    <h2 class="section-title">The <span class="text-red">Problem</span></h2>
+    <div class="content-box glass-panel">
+      <div class="icon-header">
+        <i class="fa-solid fa-triangle-exclamation text-red"></i>
+      </div>
+      <p>Phishing websites are increasing rapidly and look identical to real websites. Users cannot easily identify fake sites, leading to data theft, password leaks, and financial loss. The invisible threat is everywhere, and staying secure requires constant vigilance.</p>
+    </div>
+  </section>
+
+  <!-- 3. Objective Section -->
+  <section class="objective section-container" id="objective">
+    <h2 class="section-title">Our <span class="text-green">Objective</span></h2>
+    <div class="content-box glass-panel light-border">
+      <div class="icon-header">
+        <i class="fa-solid fa-bullseye text-green"></i>
+      </div>
+      <p>We aim to provide a simple, powerful tool where users can enter a URL and instantly know whether it is <strong>Safe</strong>, <strong>Suspicious</strong>, or <strong>Dangerous</strong> before they compromise their credentials.</p>
+    </div>
+  </section>
+
+  <!-- 4. How It Works Section -->
+  <section class="how-it-works section-container" id="how-it-works">
+    <h2 class="section-title">How It Works</h2>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-icon"><i class="fa-solid fa-lock"></i></div>
+        <h3>Step 1: Check HTTPS</h3>
+        <p>We verify the protocol to ensure communication is encrypted.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+        <h3>Step 2: Scan Keywords</h3>
+        <p>Our engine looks for common malicious keywords like 'login' or 'verify'.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-icon"><i class="fa-solid fa-microchip"></i></div>
+        <h3>Step 3: Classify Website</h3>
+        <p>Based on our rule-set, the URL is scored to determine the threat level.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Input Feature Section -->
+  <section class="detector section-container" id="detector">
+    <h2 class="section-title">Test a URL</h2>
+    <div class="detector-panel glass-panel">
+      <form id="scanForm" class="scan-form">
+        <div class="input-group">
+          <i class="fa-solid fa-link input-icon"></i>
+          <input type="text" id="urlInput" placeholder="Enter website URL (e.g., https://example.com)" required autocomplete="off">
+        </div>
+        <button type="submit" class="btn-primary" id="scanBtn">
+          <i class="fa-solid fa-radar"></i> Scan Website
+        </button>
+      </form>
+      
+      <div id="resultContainer" class="result-container hidden">
+        <div class="spinner hidden" id="loadingSpinner"></div>
+        <div class="result-card" id="resultCard">
+          <div class="result-icon" id="resultIcon"></div>
+          <div class="result-text">
+            <h3 id="resultStatus">Status</h3>
+            <p id="resultMessage">Message goes here</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Features Section -->
+  <section class="features section-container" id="features">
+    <h2 class="section-title">Features</h2>
+    <div class="features-grid">
+      <div class="feature-item">
+        <i class="fa-solid fa-bolt text-yellow"></i>
+        <span>Instant Results</span>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-palette text-green"></i>
+        <span>Color-Based Alerts</span>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-hand-pointer text-yellow"></i>
+        <span>Easy to Use</span>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-lightbulb text-green"></i>
+        <span>Awareness Tips</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Tech Stack Section -->
+  <section class="tech-stack section-container" id="tech-stack">
+    <h2 class="section-title">Tech Stack</h2>
+    <div class="tech-grid">
+      <div class="tech-card">
+        <i class="fa-brands fa-html5"></i>
+        <h4>No-Code Focus</h4>
+        <p>Built rapidly using Antigravity structural design</p>
+      </div>
+      <div class="tech-card">
+        <i class="fa-solid fa-gears"></i>
+        <h4>Rule-Based Engine</h4>
+        <p>Custom detection logic checking multiple payload vectors</p>
+      </div>
+      <div class="tech-card">
+        <i class="fa-solid fa-mobile-screen"></i>
+        <h4>Mobile-Friendly</h4>
+        <p>Fully responsive UI for protecting you on the go</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Future Enhancements Section -->
+  <section class="future section-container" id="future">
+    <h2 class="section-title">Future <span class="text-yellow">Enhancements</span></h2>
+    <ul class="enhancement-list glass-panel">
+      <li><i class="fa-brands fa-chrome"></i> <strong>Browser Extension:</strong> Real-time protection while surfing.</li>
+      <li><i class="fa-solid fa-brain"></i> <strong>AI-based Detection:</strong> Deep learning models to catch zero-day attacks.</li>
+      <li><i class="fa-solid fa-server"></i> <strong>Real-time API Integration:</strong> Sync with global threat databases.</li>
+      <li><i class="fa-solid fa-chart-pie"></i> <strong>Advanced Threat Analysis:</strong> Detailed breakdowns of malicious payloads.</li>
+    </ul>
+  </section>
+
+  <!-- 9. Impact Section -->
+  <section class="impact section-container" id="impact">
+    <h2 class="section-title">Our Impact</h2>
+    <div class="impact-content glass-panel">
+      <i class="fa-solid fa-globe text-green bg-icon"></i>
+      <div class="impact-text">
+        <p>Making the internet safer for everyday users by providing intuitive tools that prevent catastrophic data loss.</p>
+        <p>Helping users build practical cybersecurity awareness one URL at a time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="branding">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>Phishing Website Detector</span>
+      </div>
+      <p class="slogan">"Stay Safe Online"</p>
+      <div class="credits">
+        <p>Designed and Built by The Antigravity Team</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
